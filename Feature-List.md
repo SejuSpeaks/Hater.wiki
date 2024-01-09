@@ -16,11 +16,7 @@ MVP Feature List
 * Users should be able to search by name and category.
 * Users should be able to view the results of their search.
 
-4.   Home Page Album List
-* Users should be able to view albums listed on the homepage.
-* Users should be able to view album by review rating.
-
-5.   Likes
+4.   Likes
 * Users should be able to add a like to an album
 * Users should be able to view likes on an album
 * Users should be able to delete their like from an album
