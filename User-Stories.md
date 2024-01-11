@@ -1,5 +1,5 @@
 ## **Feature: Application Header**
-* As a site visitor or authenticated user, I want to see a logo in the upper left of every page so that I know which site I'm on.
+* As a site visitor or authenticated user, I want to see a logo in the upper middle of every page so that I know which site I'm on.
 * As a site visitor or authenticated user, when I click the logo, I want to return to the home page.
 * As a site visitor or authenticated user, I want to see the name of the application in the browser tab so that I can quickly find this app when I have other tabs open.
 * As a site visitor, I want quick access to the "Log In" or "Sign Up" button in the upper right of every page (actions/flow are in a separate feature).
@@ -21,18 +21,20 @@
 
 ## **Feature: Landing Page - List of All Albums**
 * As a site visitor or authenticated user, I want to see a list of albums with a thumbnail image, artist, title, release date, reviews
+* As a site visitor or authenticated user, I want to be able to click any of these albums and be taken to the album's detail page.
 
 ## **Feature: View Album Details**
-* As a site visitor or authenticated user, I want to see a minimum of 1 image on the album’s details page with:
+* As a site visitor or authenticated user, I want to see an album cover image on the album’s details page with:
     * Title
     * Artist
     * Description
+    * Genre
     * Release date
     * Likes
 
 ## **Feature: View Ratings and Reviews**
 * As a site visitor or authenticated user, when viewing the home page, I want to see the rating of each album (average rounded to 1 decimal place).
-* As a site visitor or authenticated user, when viewing an album's details, I want to see the reviews posted for that album. Starting with the most recent.
+* As a site visitor or authenticated user, when viewing an album's details, I want to see the reviews posted for that album.
 * As an authenticated user, if there are no reviews yet, I should see a prompt encouraging me to leave the first review.
 * As a site visitor or authenticated user, I want to see the average rating for the album rounded to the nearest single decimal place, followed by the number of reviews posted for that album.
 
@@ -62,7 +64,7 @@
 
 ## **Feature: Delete an Album**
 * As an authenticated user, I want to delete an album I created.
-  * I would like to be able to do this from its detail page.
+  * I would like to be able to do this from the manage albums tab on my profile page.
 * As an authenticated user, I want to be prompted to confirm deleting an album before it happens.
   * Page should automatically reload with deleted album removed.
 
@@ -74,14 +76,14 @@
 
 ## **Feature: Like an Album**
 * As an authenticated user, I want to be able to "like" an album. 
-  * I want to be able to do this from anywhere the album appears.
+  * I want to be able to do this from the album's detail page.
   * I want to be able to do this by clicking an icon on or near the album.
   * Page should automatically update with created "like" added.
-* Liked album should appear on Like detailed page. 
+* Liked album should appear on Like detail page, which includes artist, album, and title.
 
 ## **Feature: Delete an Album Like**
 * As an authenticated user, I want to delete a "like" of an album.
-  * I want to be able to do this from anywhere the album appears.
+  * I want to be able to do this from the album's detail page.
   * I want to be able to do this by clicking an icon on or near the album.
     * Page should automatically update with deleted "like" removed.
 
