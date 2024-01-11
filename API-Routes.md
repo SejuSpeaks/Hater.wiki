@@ -24,4 +24,4 @@ Get User Likes (‘/likes/current’)
 
 Post Album Likes (‘/albums/<albumid>/likes’)
 
-Delete Album Likes (‘/albums/<albumid>/likes/<likeId>’)
+Delete Album Likes (‘/albums/:albumid/likes/<likeId>’)
