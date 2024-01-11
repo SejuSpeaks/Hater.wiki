@@ -7,3 +7,5 @@ Welcome to the Hater wiki!
 [Database Schema](https://github.com/SejuSpeaks/Hater/wiki/Database-Schema)
 
 [Wireframe](https://github.com/SejuSpeaks/Hater/wiki/Wireframe)
+
+[API Routes](https://github.com/SejuSpeaks/Hater/wiki/API-Routes)
