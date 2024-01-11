@@ -1,3 +1,7 @@
+
+<img width="769" alt="Screenshot 2024-01-10 at 6 01 44 PM" src="https://github.com/SejuSpeaks/Hater/assets/126830141/083b7f00-c1fb-4b9a-bca0-a5f0f68585c9">
+
+
 # **Database Schema**
 
 ## `users`
