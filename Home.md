@@ -5,3 +5,5 @@ Welcome to the Hater wiki!
 [Feature List](https://github.com/SejuSpeaks/Hater/wiki/Feature-List)
 
 [Database Schema](https://github.com/SejuSpeaks/Hater/wiki/Database-Schema)
+
+[Wireframe](https://github.com/SejuSpeaks/Hater/wiki/Wireframe)
