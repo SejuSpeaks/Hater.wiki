@@ -65,7 +65,7 @@
 * As an authenticated user, I want to be able to like an album. 
 * Liked album should appear on Like detailed page. 
 
-## **Feature: Delete an Album**
+## **Feature: Delete an Album Like**
 * As an authenticated user, I want to delete a like of an album.
     * Page should automatically reload with deleted "like" removed
 
