@@ -40,6 +40,7 @@
 * As an authenticated user, I want to create an album to include in the directory.
 * As an authenticated user, if I make a mistake while creating an album, I want useful error messages (a.k.a. validation).
 * As an authenticated user, when I successfully create an album, I want to see its details immediately.
+* * Page should redirect to album details page. 
 
 ## **Feature: Post a Review**
 * As an authenticated user, when viewing an album's details, I want to leave a review about that album.
@@ -48,22 +49,25 @@
 
 ## **Feature: Update an Album**
 * As an authenticated user, I want to update an album I created.
+* * I want to be able to update as many/few features as I would like while all other information remains.
+
 
 ## **Feature: Delete an Album**
 * As an authenticated user, I want to delete an album I created.
 * As an authenticated user, I want to be prompted to confirm deleting an album before it happens.
+* * Page should automatically reload with deleted album removed
 
 ## **Feature: Delete a Review**
 * As an authenticated user, I want to be able to delete a review I posted.
+* * Page should automatically reload with deleted review removed
 
 ## **Feature: Like an Album**
 * As an authenticated user, I want to be able to like an album. 
-
-## **Feature: Update an Album Like**
-* As an authenticated user, I want to update my “like” on an album.
+* Liked album should appear on Like detailed page. 
 
 ## **Feature: Delete an Album**
 * As an authenticated user, I want to delete a like of an album.
+* * Page should automatically reload with deleted "like" removed
 
 
 ***
