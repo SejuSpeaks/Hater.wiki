@@ -5,3 +5,5 @@
 ![Add an album](https://github.com/SejuSpeaks/Hater/assets/80376392/0124962e-31d2-4456-b063-208e1cf966b6)
 ![Update Album](https://github.com/SejuSpeaks/Hater/assets/80376392/c0895ab3-5936-497f-b77f-d291605b2cad)
 ![User Home](https://github.com/SejuSpeaks/Hater/assets/80376392/5afe2ed2-474e-4fc0-b575-5738d80dd3f0)
+![User Home](https://github.com/SejuSpeaks/Hater/assets/80376392/fff45e6b-472a-441f-9be5-3523135215f1)
+
