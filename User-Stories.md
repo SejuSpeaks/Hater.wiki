@@ -37,37 +37,53 @@
 * As a site visitor or authenticated user, I want to see the average rating for the album rounded to the nearest single decimal place, followed by the number of reviews posted for that album.
 
 ## **Feature: Create a New Album**
-* As an authenticated user, I want to create an album to include in the directory.
+* As an authenticated user, I want to be able to create an album.
+   * So that I can share albums to be rated by other users.
 * As an authenticated user, if I make a mistake while creating an album, I want useful error messages (a.k.a. validation).
+   * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+      * So that I can try again without needing to refill forms I entered valid data into.
 * As an authenticated user, when I successfully create an album, I want to see its details immediately.
-    * Page should redirect to album details page. 
+    * Page should redirect to album details page.
 
 ## **Feature: Post a Review**
 * As an authenticated user, when viewing an album's details, I want to leave a review about that album.
+   * So that I can share my opinion on the album with other users.
 * As an authenticated user, when posting a review, I want to set a star rating from 1 to 5.
-* As an authenticated user, when posting a review, if I forgot to enter text or a rating for the message, I want to see a friendly error.
+   * So that I can express my opinion on the album in a concise way.
+* As an authenticated user, when posting a review, if I forgot to enter text or a rating for the message, I want to see a friendly error message.
+   * So that I can easily and quickly fix these errors before reattempting to post a review.
 
 ## **Feature: Update an Album**
 * As an authenticated user, I want to update an album I created.
-    * I want to be able to update as many/few features as I would like while all other information remains.
+  * So that I can fix any errors I made when initially creating the album.
+* When updating an album, I want to be able to update as many/few features as I would like while all other information remains.
+  * So that I don't need to re-enter any information which is already correct.
 
 
 ## **Feature: Delete an Album**
 * As an authenticated user, I want to delete an album I created.
+  * I would like to be able to do this from its detail page.
 * As an authenticated user, I want to be prompted to confirm deleting an album before it happens.
-  * Page should automatically reload with deleted album removed
+  * Page should automatically reload with deleted album removed.
 
 ## **Feature: Delete a Review**
 * As an authenticated user, I want to be able to delete a review I posted.
-  * Page should automatically reload with deleted review removed
+  * I would like to be able to do this from the review album's detail page.
+* As an authenticated user, I want to be prompted to confirm deleting a review before it happens.
+  * Page should automatically reload with deleted review removed.
 
 ## **Feature: Like an Album**
-* As an authenticated user, I want to be able to like an album. 
+* As an authenticated user, I want to be able to "like" an album. 
+  * I want to be able to do this from anywhere the album appears.
+  * I want to be able to do this by clicking an icon on or near the album.
+  * Page should automatically update with created "like" added.
 * Liked album should appear on Like detailed page. 
 
 ## **Feature: Delete an Album Like**
-* As an authenticated user, I want to delete a like of an album.
-    * Page should automatically reload with deleted "like" removed
+* As an authenticated user, I want to delete a "like" of an album.
+  * I want to be able to do this from anywhere the album appears.
+  * I want to be able to do this by clicking an icon on or near the album.
+    * Page should automatically update with deleted "like" removed.
 
 
 ***
