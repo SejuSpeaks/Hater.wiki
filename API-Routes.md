@@ -12,6 +12,8 @@ Delete (Update) Album (‘/albums/:albumid’)
 
 Get Album Reviews (‘/albums/:albumid/reviews’)
 
+Get User Reviews ('/reviews/current')
+
 Post Album Reviews (‘/albums/:albumid/reviews’)
 
 Put (Update) Album Review (‘/reviews/:reviewId’)
