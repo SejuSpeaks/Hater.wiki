@@ -1,4 +1,4 @@
-![Logged in state -HomePage](https://github.com/SejuSpeaks/Hater/assets/80376392/01a8dd00-4cd0-43cd-a3b0-45f662dbc690)
+![Logged in state -HomePage (1)](https://github.com/SejuSpeaks/Hater/assets/80376392/0e271059-a6e3-40fa-9b35-0d743e62bc4d)
 ![Login Module -HomePage](https://github.com/SejuSpeaks/Hater/assets/80376392/199c2561-a047-40cc-be0f-71bf9fa5ad7b)
 ![Album Details (1)](https://github.com/SejuSpeaks/Hater/assets/80376392/6cb8a571-45b1-474e-a198-b591c1c2f3b5)
 ![Post Review](https://github.com/SejuSpeaks/Hater/assets/80376392/047bdc79-bdb2-42bf-9dc0-3622bc1f5e5a)
