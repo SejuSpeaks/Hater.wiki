@@ -13,7 +13,7 @@ MVP Feature List
 * Users should be able to delete their review from an album.
 
 3.   Search/Filter
-* Users should be able to search by name and category.
+* Users should be able to search by title, artist, genre, description.
 * Users should be able to view the results of their search.
 
 4.   Likes
