@@ -35,7 +35,7 @@
 * As a site visitor or authenticated user, when viewing the home page, I want to see the rating of each album.
 * As a site visitor or authenticated user, when viewing an album's details, I want to see the reviews posted for that album.
 * As an authenticated user, if there are no reviews yet, I should see a prompt encouraging me to leave the first review.
-* As a site visitor or authenticated user, I want to see the average rating for the album rounded to the nearest single decimal place, followed by the number of reviews posted for that album.
+* As a site visitor or authenticated user, I want to see the average rating for the album.
 
 ## **Feature: Create a New Album**
 * As an authenticated user, I want to be able to create an album.
@@ -53,6 +53,7 @@
    * So that I can express my opinion on the album in a concise way.
 * As an authenticated user, when posting a review, if I forgot to enter text or a rating for the message, I want to see a friendly error message.
    * So that I can easily and quickly fix these errors before reattempting to post a review.
+* As an authenticated user, I should not be able to review my own album.
 
 ## **Feature: Update an Album**
 * As an authenticated user, I want to update an album I created.
@@ -63,7 +64,7 @@
 
 ## **Feature: Delete an Album**
 * As an authenticated user, I want to delete an album I created.
-  * I would like to be able to do this from the manage albums tab on my profile page.
+  * I would like to be able to do this from the My Albums tab on my profile page.
 * As an authenticated user, I want to be prompted to confirm deleting an album before it happens.
   * Page should automatically reload with deleted album removed.
 
@@ -76,14 +77,15 @@
 ## **Feature: Like an Album**
 * As an authenticated user, I want to be able to "like" an album. 
   * I want to be able to do this from the album's detail page.
-  * I want to be able to do this by clicking an icon on or near the album.
+  * I want to be able to do this by clicking an icon/button on or near the album.
   * Page should automatically update with created "like" added.
 * Liked album should appear on Like detail page, which includes artist, album, and title.
+* As an authenticated user, I should not be able to like my own album.
 
 ## **Feature: Delete an Album Like**
 * As an authenticated user, I want to delete a "like" of an album.
   * I want to be able to do this from the album's detail page.
-  * I want to be able to do this by clicking an icon on or near the album.
+  * I want to be able to do this by clicking an icon/button on or near the album.
     * Page should automatically update with deleted "like" removed.
 
 
