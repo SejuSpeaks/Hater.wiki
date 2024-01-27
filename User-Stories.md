@@ -19,8 +19,9 @@
 * As a site visitor, if I make a mistake while creating my account, I want to be able to see messages notifying me of what is wrong (could be one or more errors).
 
 ## **Feature: Landing Page - List of All Albums**
-* As a site visitor or authenticated user, I want to see a list of albums with a thumbnail image, artist, title, release date, average rating
+* As a site visitor or authenticated user, I want to see a list of albums ordered by average rating with a thumbnail image, artist, title, release date, average rating.
 * As a site visitor or authenticated user, I want to be able to click any of these albums and be taken to the album's detail page.
+
 
 ## **Feature: View Album Details**
 * As a site visitor or authenticated user, I want to see an album cover image on the album’s details page with:
