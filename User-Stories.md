@@ -32,7 +32,7 @@
     * Likes
 
 ## **Feature: View Ratings and Reviews**
-* As a site visitor or authenticated user, when viewing the home page, I want to see the rating of each album (average rounded to 1 decimal place).
+* As a site visitor or authenticated user, when viewing the home page, I want to see the rating of each album.
 * As a site visitor or authenticated user, when viewing an album's details, I want to see the reviews posted for that album.
 * As an authenticated user, if there are no reviews yet, I should see a prompt encouraging me to leave the first review.
 * As a site visitor or authenticated user, I want to see the average rating for the album rounded to the nearest single decimal place, followed by the number of reviews posted for that album.
