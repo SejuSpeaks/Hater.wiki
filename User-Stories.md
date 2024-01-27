@@ -24,7 +24,7 @@
 
 
 ## **Feature: Landing Page Search Bar**
-*As a site visitor or authenticated user, I want to be able to search for any album based on the title, artist Name, Genre, or description 
+* As a site visitor or authenticated user, I want to be able to search for any album based on the title, artist Name, Genre, or description 
 
 
 ## **Feature: View Album Details**
