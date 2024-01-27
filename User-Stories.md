@@ -23,6 +23,10 @@
 * As a site visitor or authenticated user, I want to be able to click any of these albums and be taken to the album's detail page.
 
 
+## **Feature: Landing Page Search Bar**
+*As a site visitor or authenticated user, I want to be able to search for any album based on the title, artist Name, Genre, or description 
+
+
 ## **Feature: View Album Details**
 * As a site visitor or authenticated user, I want to see an album cover image on the album’s details page with:
     * Title
