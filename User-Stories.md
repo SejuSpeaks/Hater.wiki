@@ -7,7 +7,6 @@
 
 ## **Feature: Log In**
 * As a site visitor (when not signed in). I want to be able to sign in from any page.
-* I want to be able to press a single button to successfully log in to a "demo" account.
 * As an authenticated user, I want to refresh any page I'm on and stay signed in.
 
 ## **Feature: User Menu and Log Out**
