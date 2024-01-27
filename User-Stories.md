@@ -93,5 +93,10 @@
   * I want to be able to do this by clicking an icon/button on or near the album.
     * Page should automatically update with deleted "like" removed.
 
+## **Feature: Profile Page**
+* As an authenticated user, I can view my profile page
+* As an authenticated user, I should be able to see a list of my Reviewed Albums which shows Album image, artist, title and rating we gave it, 
+* As an authenticated user, I should be able to see a list of my Liked Albums which shows Album image, artist name, title, and release date,
+* As an authenticated user, I should be able to see a list of my Albums, which shows albums we created alongside an update and delete button to manage album 
 
 ***
